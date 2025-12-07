@@ -25,3 +25,8 @@ Most creators are overpaying by 500% for video processing credits. Here is the m
 1.  Go to the [Reelify Dashboard](https://reelifyclips.com/).
 2.  Sign up (No Credit Card required).
 3.  Your 90 hours are instantly active.
+
+
+---
+
+[⬅️ **Back to Main Repository**](https://github.com/geniuscoder01/awesome-free-opusclip-alternatives)
