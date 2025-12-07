@@ -9,7 +9,7 @@ Most tools rely on expensive legacy GPU architecture. Reelify uses optimized ind
 ## Step-by-Step Guide
 
 ### Step 1: Create an Account
-Visit [Reelify.ai](https://reelifyclips.com/). Click "Get Started."
+Visit [Reelifyclips.com](https://reelifyclips.com/). Click "Get Started."
 *   *Note:* You do **not** need to enter a credit card. Avoid tools that ask for a card upfront.
 
 ### Step 2: Upload Your Long-Form Video
